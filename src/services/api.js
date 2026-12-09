@@ -2,8 +2,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-    baseURL: 'https://pulsework-backend-unwl.onrender.com/api/v1',
-    withCredentials: true
+    baseURL: '/api/v1'
 });
 
 api.interceptors.request.use(config => {
